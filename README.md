@@ -1,5 +1,7 @@
 # API, REST e RESTFUL
 
+Estudos
+
 ## API
 
 Cliente (Client)
@@ -69,4 +71,5 @@ RESTful, é a aplicação dos padrões REST.
   - 404: Not Found!
 - 5xx: Server Error
   500: Internal Server Error
+
 # estudos-api
